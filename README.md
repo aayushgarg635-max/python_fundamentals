@@ -1,7 +1,7 @@
 
-# 🐍 MY PYTHON COMPLETE COURSE - FUNDAMENTALS $ MINI PROJECTS
+# 🐍 MY PYTHON COMPLETE COURSE - FUNDAMENTALS & MINI PROJECTS
 
-This repository is a record of my Python learning journey. Each chapter's concepts and practice sets or revision files and quick quizzes will be added separately as i learn them and increase my level gradually in programing in python then will learn c and c++ too for better memory understanding and then web development(HTML/CSS/JS) skills in future time
+This repository is a record of my Python learning journey. Each chapter's concepts and practice sets or revision files and quick quizzes will be added separately.
 
 ## 📁 Structure
 - Chapter-01 - Basics, pip, modules 
@@ -17,7 +17,8 @@ This repository is a record of my Python learning journey. Each chapter's concep
 - Chapter-11 Inheritance in OOPS
 - Chapter-12 Advanced python - 1
 - Chapter-13 Advanced python - 2
-- projects
+- mini projects
+- intermedate projcts
 - Quick Quizzes - These files contains a quick revision of important points and concepts and memorisation of small bugs to avoid during building complex and intermediate level programs in python
 ## 🚀 Progress
 - [x] ch-01 Concepts
@@ -56,10 +57,10 @@ This repository is a record of my Python learning journey. Each chapter's concep
 - Git
 - Github
 ## LEARNING APPROACH
-- Handbook Revision and Review of concepts
+- Handbook Revision and Review of concepts done by building some mini projects
 - Regular commits on github
-- Focusing on logic building
-- Revising and rebuilding concepts daily
+- Focusing on logic building 
+- Revising and rebuilding concepts daily with a bit reconstruction of code if needed
 - Currently not using any AI majorly  to build strong core concepts in logic building and programming just using it sometimes for debugging and hints in projects and problems like for improving code in calculator ,game, guess etc. 
 - mini projects listed will be in another repos
 # Mini projects i will be building with alignment with this course :
