@@ -19,7 +19,7 @@ This repository is a record of my Python learning journey. Each chapter's concep
 - Chapter-13 Advanced python - 2
 - mini projects
 - intermedate projcts
-- Quick Quizzes - These files contains a quick revision of important points and concepts and memorisation of small bugs to avoid during building complex and intermediate level programs in python then will built some advanced level too
+- Quick Quizzes - These files contains a quick revision of important points and concepts and memorisation of small bugs to avoid during building complex and intermediate level programs in python then will built some advanced level too as my level increases gradually 
 ## 🚀 Progress
 - [x] ch-01 Concepts
 - [x] ch-01 Practice Set
