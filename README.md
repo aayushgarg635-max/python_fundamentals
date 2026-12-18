@@ -4,7 +4,7 @@
 This repository is a record of my Python learning journey. Each chapter's concepts and practice sets or revision files and quick quizzes will be added separately as i will complete them in progressive order
 
 ## 📁 Structure
-- Chapter-01 - Basics, pip, modules 
+- Chapter-01 - Basics, pip, modules,comments
 - Chapter-02 - Variables , Datatypes
 - Chapter-03 - Strings
 - Chapter-04 - Lists and Tuples
